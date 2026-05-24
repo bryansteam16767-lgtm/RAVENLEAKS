@@ -1,0 +1,6 @@
+{
+  "name": "RavenLeaks",
+  "description": "El portal definitivo de filtraciones, leaks y próximas skins de Fortnite en tiempo real con contenido de HYPEX, Jorge_Most y Bryanviera16767.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
